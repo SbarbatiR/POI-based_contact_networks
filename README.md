@@ -1,7 +1,8 @@
 # Pipeline
 ## 1. Data "collection"
-&rarr; From raw data extract one table per city with user visits to POI for a large time window (we did 3 months).
+&rarr; We assume that from raw data one table per city with user visits to POI was extracted and saved to the dedicated space already. We collected visits for 3 months in 2019. Stops belonging to a specific city were identified through zipcodes.
 
+The following sections describe the inner workings of [Worksheet_pipeline.py](https://github.com/SbarbatiR/POI-based_contact_networks/blob/main/Worksheet_pipeline.py).
 ## 2. Data "manipulation"
 &rarr; Select specific time window (ex. two weeks) and a $\Delta t$. <br>
 &rarr; For each city in 1.: <br>
